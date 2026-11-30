@@ -1,11 +1,11 @@
 {
-  "version": "2026113002",
-  "notes": "2026113002 · 11-30 第 2 版\n\n- 新增「文本配音」独立入口：纯文本直接生成配音音频 + 同步 SRT，不导入视频、不建项目。\n- 支持 Kokoro / Edge-TTS / Kitten / Breeze；Breeze 54 音色、7 种语气，(sigh)/(laugh)/[叹气] 可念出来。\n- 语速 0.5–2.0x、段间停顿 0.3/0.5/0.8 秒、MP3/WAV；逐句字幕随音频生成。\n- 配音历史可回听、下载、打开文件夹、删除，重启不丢；成品存独立 text_dub_outputs，更新不清理。\n- 全量包 296 MB，可直接覆盖 2026113001 及更早版本。",
-  "zip": "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113002/NewsDubbingStudio-2026113002.zip",
+  "version": "2026113003",
+  "notes": "2026113003 · 11-30 第 3 版\n\n- 应用内更新改走 Windows 系统代理（也认 HTTPS_PROXY / config.json: update_proxy）：直连 49 KB/s → 实测约 4.9 MB/s，296 MB 从一小时以上降到约一分钟。\n- 下载源按实测速度排序：有代理 GitHub 优先、无代理 gh-proxy 优先，ghproxy.net 不再排第一；进度显示 MB 与 MB/s。\n- 含 2026113002 的「文本配音」：纯文本直接生成配音 + 同步 SRT，Kokoro/Edge/Kitten/Breeze，历史回听与下载。\n- 第一次升级到本版仍需下载一次全量包；装好 3003 后，后续应用内更新才走新逻辑。",
+  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113003/NewsDubbingStudio-2026113003.zip",
   "mirrors": [
-    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113002/NewsDubbingStudio-2026113002.zip",
-    "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113002/NewsDubbingStudio-2026113002.zip"
+    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113003/NewsDubbingStudio-2026113003.zip",
+    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113003/NewsDubbingStudio-2026113003.zip"
   ],
-  "sha256": "861C2BD0E8A309BA529D43FA25EAA73A2ECAF766898737A62ED53AF486115A61",
-  "size": 310426503
+  "sha256": "3FECCEA8D4973187F632D5041A3B1A7F46D11EFC1903ACF55D276AE460373CE4",
+  "size": 310429588
 }
