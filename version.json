@@ -1,11 +1,11 @@
 {
-  "version": "2026113003",
-  "notes": "2026113003 · 11-30 第 3 版\n\n- 应用内更新改走 Windows 系统代理（也认 HTTPS_PROXY / config.json: update_proxy）：直连 49 KB/s → 实测约 4.9 MB/s，296 MB 从一小时以上降到约一分钟。\n- 下载源按实测速度排序：有代理 GitHub 优先、无代理 gh-proxy 优先，ghproxy.net 不再排第一；进度显示 MB 与 MB/s。\n- 含 2026113002 的「文本配音」：纯文本直接生成配音 + 同步 SRT，Kokoro/Edge/Kitten/Breeze，历史回听与下载。\n- 第一次升级到本版仍需下载一次全量包；装好 3003 后，后续应用内更新才走新逻辑。",
-  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113003/NewsDubbingStudio-2026113003.zip",
+  "version": "2026113005",
+  "notes": "2026113005 · 12-01 第 1 版\n\n- 文本配音的音色锁定：Breeze 改用固定中性句生成参考音并注册成克隆音色，整篇（含 5 路并发）锁在同一个人声上，不再逐句变声。\n- 英文分句修复：句号后紧跟大写字母（如 [11121.Rockstar's）也能正确断句，超长句按标点/逗号/空格找安全切点，不再把词组拦腰切断。\n- 引用残渣清理：[1]、[4][1] 以及 [11121.、[312l. 这类 OCR 残渣不再被念出来；[叹气]、(sigh)、(laugh) 等情绪标签完整保留。\n- 短句兜底：某句明显短于文本长度对应的下限时，用同一音色串行重跑一次取更长结果，避免尾音被提前掐断。\n- 服务重启或音色文件丢失后会自动重新注册锚点音色，不报错。\n- 时间轴配音（视频）复用同一锚点，视频配音的并发音色漂移一并修复。\n- 第一次升级到本版仍需下载一次全量包；装好 3005 后，后续应用内更新走增量逻辑。",
+  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113005/NewsDubbingStudio-2026113005.zip",
   "mirrors": [
-    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113003/NewsDubbingStudio-2026113003.zip",
-    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113003/NewsDubbingStudio-2026113003.zip"
+    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113005/NewsDubbingStudio-2026113005.zip",
+    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113005/NewsDubbingStudio-2026113005.zip"
   ],
-  "sha256": "3FECCEA8D4973187F632D5041A3B1A7F46D11EFC1903ACF55D276AE460373CE4",
-  "size": 310429588
+  "sha256": "EC9FB1A4BA5731B0533313FB5BBA739DC1A1AD9F5CA50D2789D90AE24C2D18DE",
+  "size": 310438076
 }
