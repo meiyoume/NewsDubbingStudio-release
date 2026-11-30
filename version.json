@@ -1,11 +1,11 @@
 {
-  "version": "2026111904",
-  "notes": "2026111904 · 11-19 第 4 版\n\n- 新增 Breeze TTS 2 本地显卡引擎（可选下载）：54 个描述音色、7 种语气，下载前会检测显卡，没有独立显卡 / 显存不足 4 GB / 缺 Vulkan 时锁死下载。\n- 时间轴配音并发预热：43 段新闻实测 856.7 秒 → 396.1 秒（约 2.2 倍）。\n- 修复接缝抢话：上一段保留原音、下一段重配且零间隙时，按原音真正的停顿顺移切入。\n- 不同音色音量差 18 dB 已做整段归一；去掉 1%~5% 的无效加速提示。\n- 全量包 296 MB；另有从 2026111411 升级的增量包 33 MB。",
-  "zip": "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026111904/NewsDubbingStudio-2026111904.zip",
+  "version": "2026113001",
+  "notes": "2026113001 · 11-30 第 1 版\n\n- Breeze 稳定性专项：8 GB 显卡并发固定 5 路（DXGI 读显存，修掉 WMI 4 GB 截断）。\n- 服务单实例启动、端口占用自动重试、空闲退出不打断请求；409 占用退避约 1 分钟。\n- 逐句缓存原子写入 + 版本归档 + 512 MB LRU；预取连续失败或服务退出立即熔断。\n- 接缝按实际底噪找停顿，超过 1.35x 变速会记录段落并告警；逐句响度归一 + 软拐点限幅。\n- 打包防呆：发现预置 Breeze 试听音频即中止打包。\n- 全量包 296 MB，可直接覆盖 2026111904 及更早版本。",
+  "zip": "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113001/NewsDubbingStudio-2026113001.zip",
   "mirrors": [
-    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026111904/NewsDubbingStudio-2026111904.zip",
-    "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026111904/NewsDubbingStudio-2026111904.zip"
+    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113001/NewsDubbingStudio-2026113001.zip",
+    "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113001/NewsDubbingStudio-2026113001.zip"
   ],
-  "sha256": "A91C874711A43C31302468DC52E02A269F7107AD8D0D9590989A62F64487DB7E",
-  "size": 310376994
+  "sha256": "BD3E0A8D7710F361C317F97F648BAAE1E97858079E64AEBD50E3EF33398037D7",
+  "size": 310394763
 }
