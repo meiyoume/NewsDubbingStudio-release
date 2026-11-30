@@ -1,11 +1,11 @@
 {
-  "version": "2026113001",
-  "notes": "2026113001 · 11-30 第 1 版\n\n- Breeze 稳定性专项：8 GB 显卡并发固定 5 路（DXGI 读显存，修掉 WMI 4 GB 截断）。\n- 服务单实例启动、端口占用自动重试、空闲退出不打断请求；409 占用退避约 1 分钟。\n- 逐句缓存原子写入 + 版本归档 + 512 MB LRU；预取连续失败或服务退出立即熔断。\n- 接缝按实际底噪找停顿，超过 1.35x 变速会记录段落并告警；逐句响度归一 + 软拐点限幅。\n- 打包防呆：发现预置 Breeze 试听音频即中止打包。\n- 全量包 296 MB，可直接覆盖 2026111904 及更早版本。",
-  "zip": "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113001/NewsDubbingStudio-2026113001.zip",
+  "version": "2026113002",
+  "notes": "2026113002 · 11-30 第 2 版\n\n- 新增「文本配音」独立入口：纯文本直接生成配音音频 + 同步 SRT，不导入视频、不建项目。\n- 支持 Kokoro / Edge-TTS / Kitten / Breeze；Breeze 54 音色、7 种语气，(sigh)/(laugh)/[叹气] 可念出来。\n- 语速 0.5–2.0x、段间停顿 0.3/0.5/0.8 秒、MP3/WAV；逐句字幕随音频生成。\n- 配音历史可回听、下载、打开文件夹、删除，重启不丢；成品存独立 text_dub_outputs，更新不清理。\n- 全量包 296 MB，可直接覆盖 2026113001 及更早版本。",
+  "zip": "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113002/NewsDubbingStudio-2026113002.zip",
   "mirrors": [
-    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113001/NewsDubbingStudio-2026113001.zip",
-    "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113001/NewsDubbingStudio-2026113001.zip"
+    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113002/NewsDubbingStudio-2026113002.zip",
+    "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113002/NewsDubbingStudio-2026113002.zip"
   ],
-  "sha256": "BD3E0A8D7710F361C317F97F648BAAE1E97858079E64AEBD50E3EF33398037D7",
-  "size": 310394763
+  "sha256": "861C2BD0E8A309BA529D43FA25EAA73A2ECAF766898737A62ED53AF486115A61",
+  "size": 310426503
 }
