@@ -1,11 +1,11 @@
 {
-  "version": "2026113005",
-  "notes": "2026113005 · 12-01 第 1 版\n\n- 文本配音的音色锁定：Breeze 改用固定中性句生成参考音并注册成克隆音色，整篇（含 5 路并发）锁在同一个人声上，不再逐句变声。\n- 英文分句修复：句号后紧跟大写字母（如 [11121.Rockstar's）也能正确断句，超长句按标点/逗号/空格找安全切点，不再把词组拦腰切断。\n- 引用残渣清理：[1]、[4][1] 以及 [11121.、[312l. 这类 OCR 残渣不再被念出来；[叹气]、(sigh)、(laugh) 等情绪标签完整保留。\n- 短句兜底：某句明显短于文本长度对应的下限时，用同一音色串行重跑一次取更长结果，避免尾音被提前掐断。\n- 服务重启或音色文件丢失后会自动重新注册锚点音色，不报错。\n- 时间轴配音（视频）复用同一锚点，视频配音的并发音色漂移一并修复。\n- 第一次升级到本版仍需下载一次全量包；装好 3005 后，后续应用内更新走增量逻辑。",
-  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113005/NewsDubbingStudio-2026113005.zip",
+  "version": "2026113010",
+  "notes": "2026113010 · 12-01 第 2 版\n\n- 启动速度专项优化：双击到首页真正可点击从约 3.37s 降到约 2.56s（约 -24%），窗口出现从 2.53s 降到 1.74s。\n- 显卡隧道改为后台启动，不再阻塞端口监听与窗口显示；关闭共享时仍能可靠停止隧道。\n- WebView2 初始化与健康检查并行；首次运行的文件安全标记检查改为快速探测，窗口显示更快。\n- 首屏状态接口增加缓存并在后台预热，设置页与项目列表打开更快。\n- 显卡加速改为后台激活，Kokoro 与 Breeze 仍正常使用 CUDA。\n- 视频配音、文本配音、Breeze 锁音色、远程显卡共享功能均未改动；555 项单测全绿。\n- 安装包内 ffmpeg / ffprobe 完整。",
+  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113010/NewsDubbingStudio-2026113010.zip",
   "mirrors": [
-    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113005/NewsDubbingStudio-2026113005.zip",
-    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113005/NewsDubbingStudio-2026113005.zip"
+    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113010/NewsDubbingStudio-2026113010.zip",
+    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113010/NewsDubbingStudio-2026113010.zip"
   ],
-  "sha256": "EC9FB1A4BA5731B0533313FB5BBA739DC1A1AD9F5CA50D2789D90AE24C2D18DE",
-  "size": 310438076
+  "sha256": "33A33B8D781574E945E4E3A5418BCD7BD95E5A1EB9299ED53601F365A4953DDC",
+  "size": 310478429
 }
