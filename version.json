@@ -1,11 +1,11 @@
 {
-  "version": "2026113010",
-  "notes": "2026113010 · 12-01 第 2 版\n\n- 启动速度专项优化：双击到首页真正可点击从约 3.37s 降到约 2.56s（约 -24%），窗口出现从 2.53s 降到 1.74s。\n- 显卡隧道改为后台启动，不再阻塞端口监听与窗口显示；关闭共享时仍能可靠停止隧道。\n- WebView2 初始化与健康检查并行；首次运行的文件安全标记检查改为快速探测，窗口显示更快。\n- 首屏状态接口增加缓存并在后台预热，设置页与项目列表打开更快。\n- 显卡加速改为后台激活，Kokoro 与 Breeze 仍正常使用 CUDA。\n- 视频配音、文本配音、Breeze 锁音色、远程显卡共享功能均未改动；555 项单测全绿。\n- 安装包内 ffmpeg / ffprobe 完整。",
-  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113010/NewsDubbingStudio-2026113010.zip",
+  "version": "2026113011",
+  "notes": "2026113011 · 12-01 第 3 版\n\n- 远程显卡连接状态改为按钮下方整行横幅：已连接绿色大字显示 GPU 名称，失败红色写明原因，未连接灰色提示本机模式；关闭再打开设置仍保持。\n- 连接或断开远程显卡后立即刷新 Breeze 状态，无需重启软件；文本配音与视频配音的 Breeze TTS 2 选项在远程模式下立即解锁并显示「远程显卡」。\n- 文本配音引擎下拉框旁新增「✅ 远程显卡已就绪」标签，未连接时自动隐藏。\n- 修复 60 秒 TTL 缓存导致远程连接后状态滞后的问题。\n- 视频配音、文本配音、Breeze 锁音色、远程显卡共享功能均未改动；557 项单测全绿。\n- 安装包内 ffmpeg / ffprobe 完整。",
+  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113011/NewsDubbingStudio-2026113011.zip",
   "mirrors": [
-    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113010/NewsDubbingStudio-2026113010.zip",
-    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113010/NewsDubbingStudio-2026113010.zip"
+    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113011/NewsDubbingStudio-2026113011.zip",
+    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113011/NewsDubbingStudio-2026113011.zip"
   ],
-  "sha256": "33A33B8D781574E945E4E3A5418BCD7BD95E5A1EB9299ED53601F365A4953DDC",
-  "size": 310478429
+  "sha256": "2985E58EA0F17D8C47AEAE1E4720C6C83B884BEE407E052B1917D8E98389D597",
+  "size": 310480408
 }
