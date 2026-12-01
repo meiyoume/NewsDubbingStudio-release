@@ -1,11 +1,11 @@
 {
-  "version": "2026113011",
-  "notes": "2026113011 · 12-01 第 3 版\n\n- 远程显卡连接状态改为按钮下方整行横幅：已连接绿色大字显示 GPU 名称，失败红色写明原因，未连接灰色提示本机模式；关闭再打开设置仍保持。\n- 连接或断开远程显卡后立即刷新 Breeze 状态，无需重启软件；文本配音与视频配音的 Breeze TTS 2 选项在远程模式下立即解锁并显示「远程显卡」。\n- 文本配音引擎下拉框旁新增「✅ 远程显卡已就绪」标签，未连接时自动隐藏。\n- 修复 60 秒 TTL 缓存导致远程连接后状态滞后的问题。\n- 视频配音、文本配音、Breeze 锁音色、远程显卡共享功能均未改动；557 项单测全绿。\n- 安装包内 ffmpeg / ffprobe 完整。",
-  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113011/NewsDubbingStudio-2026113011.zip",
+  "version": "2026113012",
+  "notes": "2026113012 · 12-01 第 4 版\n\n- 修复每次启动都全屏/最大化：没有有效记录时改为工作区 78% 的普通窗口并居中。\n- 普通窗口尺寸与最大化状态分开保存；最大化或最小化关闭时只更新标志，不再用全屏/最小化尺寸覆盖普通窗口。\n- 修复 125% / 150% 缩放下窗口越开越小：DPI 逻辑像素与物理像素统一换算，最小窗口 960×640。\n- 修复最大化后点还原变成极小窗口：启动时先恢复普通尺寸再最大化，还原准确回到上次大小。\n- 旧 window_state.json 里的小尺寸或屏幕外坐标会自动校正到当前屏幕可见区域。\n- 视频配音、文本配音、Breeze 锁音色、远程显卡共享功能均未改动；563 项单测全绿。\n- 安装包内 ffmpeg / ffprobe 完整。",
+  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113012/NewsDubbingStudio-2026113012.zip",
   "mirrors": [
-    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113011/NewsDubbingStudio-2026113011.zip",
-    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113011/NewsDubbingStudio-2026113011.zip"
+    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113012/NewsDubbingStudio-2026113012.zip",
+    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113012/NewsDubbingStudio-2026113012.zip"
   ],
-  "sha256": "2985E58EA0F17D8C47AEAE1E4720C6C83B884BEE407E052B1917D8E98389D597",
-  "size": 310480408
+  "sha256": "5ABFF73CD182B33FE2FB0EAD10D04288EE53A8989E56A053B395249B3F16E63A",
+  "size": 310484677
 }
