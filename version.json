@@ -1,11 +1,11 @@
 {
-  "version": "2026113012",
-  "notes": "2026113012 · 12-01 第 4 版\n\n- 修复每次启动都全屏/最大化：没有有效记录时改为工作区 78% 的普通窗口并居中。\n- 普通窗口尺寸与最大化状态分开保存；最大化或最小化关闭时只更新标志，不再用全屏/最小化尺寸覆盖普通窗口。\n- 修复 125% / 150% 缩放下窗口越开越小：DPI 逻辑像素与物理像素统一换算，最小窗口 960×640。\n- 修复最大化后点还原变成极小窗口：启动时先恢复普通尺寸再最大化，还原准确回到上次大小。\n- 旧 window_state.json 里的小尺寸或屏幕外坐标会自动校正到当前屏幕可见区域。\n- 视频配音、文本配音、Breeze 锁音色、远程显卡共享功能均未改动；563 项单测全绿。\n- 安装包内 ffmpeg / ffprobe 完整。",
-  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113012/NewsDubbingStudio-2026113012.zip",
+  "version": "2026113016",
+  "notes": "2026113016 · 12-02 第 1 版\n\n- 新增 Ming-3.0-TTS 0.5B 引擎（可克隆 · 本地/远程显卡）：外置显卡侧车，torch 与权重不进安装包。\n- 三引擎严格显存互斥：Breeze / Qwen3-TTS / Ming，任一时刻只有一个占显卡；设置页新增「一键释放全部显存」。\n- Ming 实测 RTF 1.43–1.48（每步约 78 ms 音频），峰值显存约 3.1 GB。\n- Ming 与 Qwen3-TTS 共用同一套克隆音色库，另内置「Ming 默认音色」。\n- 长文按标点切短句（英文 ≤180 字符、中文 ≤50 字）串行合成，单次请求稳低于 100 秒，远程共享不再撞 Cloudflare 超时。\n- 文本配音新增 Ming 情绪标签快捷栏：[Laughter] [Sigh] [Breathing] [Cough] [Surprise-ah]。\n- 远程共享新增 /v1/remote/ming/voices 与 /v1/remote/ming/synthesize，支持宿主机音色与临时上传参考音（不写入宿主机音色库）。\n- 全量 643 项单测通过；安装包内 ffmpeg / ffprobe 与两个侧车脚本完整。",
+  "zip": "https://gh-proxy.com/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113016/NewsDubbingStudio-2026113016.zip",
   "mirrors": [
-    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113012/NewsDubbingStudio-2026113012.zip",
-    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113012/NewsDubbingStudio-2026113012.zip"
+    "https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113016/NewsDubbingStudio-2026113016.zip",
+    "https://ghproxy.net/https://github.com/meiyoume/NewsDubbingStudio-release/releases/download/v2026113016/NewsDubbingStudio-2026113016.zip"
   ],
-  "sha256": "5ABFF73CD182B33FE2FB0EAD10D04288EE53A8989E56A053B395249B3F16E63A",
-  "size": 310484677
+  "sha256": "22966D00FA612F3B83CCA86041BE5D4DB941B0DB3617BDCB74F84B11B9BC8891",
+  "size": 310608490
 }
